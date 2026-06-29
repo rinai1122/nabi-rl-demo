@@ -26,19 +26,19 @@ time-since-cue and the prediction error can migrate backwards in time.
 
 ```bash
 pip install -r requirements.txt
-python td_dopamine.py
+jupyter notebook td_dopamine.ipynb
 ```
 
-This prints a summary and writes two figures to `figures/`:
+Then run all cells. The notebook prints the summary and renders two figures inline:
 
-- `rpe_traces.png` — the three canonical RPE traces side by side.
-- `rpe_migration.png` — a trial x timestep heatmap showing the RPE peak
-  migrating from reward to cue over the course of training.
+- the three canonical RPE traces side by side, and
+- a trial x timestep heatmap showing the RPE peak migrating from reward to cue
+  over the course of training.
 
 ## Files
 
-- `td_dopamine.py` — the full experiment (task, TD(0) learner, plots).
-- `requirements.txt` — `numpy`, `matplotlib`.
+- `td_dopamine.ipynb` — the full hands-on experiment (task, TD(0) learner, plots).
+- `requirements.txt` — `numpy`, `matplotlib`, `jupyter`.
 
 ## References
 
